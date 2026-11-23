@@ -47,8 +47,7 @@ Verified against MAIster `web/lib/capabilities/*` + the
 
 - **Skills + agents files are copied wholesale** at launch:
   `capability/skills/*` → `<worktree>/.claude/skills/*` and
-  `capability/agents/*` → `<worktree>/.claude/agents/*` (per-project, for every
-  Installed bundle — **not** gated on a node's `settings.skills`).
+  `capability/agents/*` → `<worktree>/.claude/agents/*` for every installed project bundle.
 - The adapter sets `settingSources: ["user","project","local"]`, so the SDK
   loads those project `.claude/` skills + agents; the `claude_code` system
   preset exposes the Skill + Task (subagent) tools. `AskUserQuestion` is the
